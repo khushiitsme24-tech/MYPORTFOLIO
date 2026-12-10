@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b12">
+  <meta name="description" content="Contact Khushi for opportunities and project collaborations.">
+
+  <title>Contact — Khushi</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="top" data-page="contact">
+  <a class="skip-link" href="#contact">Skip to content</a>
+
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Khushi home">
+      <span class="brand-mark">K<span>💕</span></span>
+      <span>KHUSHI</span>
+    </a>
+
+    <div class="top-actions">
+      <span class="availability">
+        <i></i>
+        OPEN TO OPPORTUNITIES
+      </span>
+
+      <div class="theme-picker">
+        <button
+          class="palette-toggle"
+          type="button"
+          aria-haspopup="menu"
+          aria-expanded="false"
+          aria-label="Choose colour theme"
+        >
+          <span class="palette-toggle-swatch"></span>
+          <span class="palette-current-name">Neon</span>
+          <span aria-hidden="true">⌄</span>
+        </button>
+
+        <div class="palette-menu" role="menu" hidden>
+          <button type="button" class="palette-option" role="menuitemradio" aria-checked="false" data-palette-choice="neon">
+            <i></i> Neon
+          </button>
+          <button type="button" class="palette-option" role="menuitemradio" aria-checked="false" data-palette-choice="aurora">
+            <i></i> Aurora
+          </button>
+          <button type="button" class="palette-option" role="menuitemradio" aria-checked="false" data-palette-choice="violet">
+            <i></i> Violet
+          </button>
+          <button type="button" class="palette-option" role="menuitemradio" aria-checked="false" data-palette-choice="coral">
+            <i></i> Coral
+          </button>
+        </div>
+      </div>
+
+      <button
+        class="theme-toggle icon-button"
+        type="button"
+        aria-label="Switch to light theme"
+        title="Switch light or dark mode"
+      >
+        <span class="theme-icon">☼</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="contact-section section-wrap" id="contact">
+      <div class="contact-panel glass reveal">
+        <div class="contact-copy">
+          <p class="eyebrow">13 — CONTACT</p>
+
+          <h2>
+            Let’s <span class="gradient-text">connect.</span>
+          </h2>
+
+          <p>
+            I’m open to opportunities and project collaborations in
+            embedded systems, industrial automation, and electrical design.
+          </p>
+
+          <div class="contact-direct">
+            <span class="mono">EMAIL</span>
+            <a class="editable" href="mailto:khushiitsme24@gmail.com">
+              khushiitsme24@gmail.com ↗
+            </a>
+          </div>
+
+          <div class="contact-direct">
+            <span class="mono">PHONE</span>
+            <a href="tel:+919729638599">+91 97296-38599 ↗</a>
+          </div>
+
+          <div class="contact-direct">
+            <span class="mono">LOCATION</span>
+            <p>Kurukshetra, Haryana, India</p>
+          </div>
+        </div>
+
+        <form
+          class="contact-form"
+          id="contact-form"
+          action="https://formsubmit.co/khushiitsme24@gmail.com"
+          method="POST"
+        >
+          <input type="hidden" name="_subject" value="New Contact Message — Khushi Portfolio">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="true">
+
+          <input
+            type="text"
+            name="_honey"
+            hidden
+            tabindex="-1"
+            autocomplete="off"
+          >
+
+          <label for="name">Your name</label>
+          <input
+            id="name"
+            name="name"
+            type="text"
+            autocomplete="name"
+            placeholder="How should I address you?"
+            required
+            minlength="2"
+          >
+
+          <label for="email">Email address</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            placeholder="you@example.com"
+            required
+          >
+
+          <label for="phone">Phone number (optional)</label>
+          <input
+            id="phone"
+            name="phone"
+            type="tel"
+            autocomplete="tel"
+            placeholder="Your phone number"
+          >
+
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            placeholder="A little about what you have in mind..."
+            required
+            minlength="10"
+          ></textarea>
+
+          <button class="button button-primary form-submit" type="submit">
+            Send Message <span aria-hidden="true">↗</span>
+          </button>
+
+          <a
+            class="button whatsapp-button"
+            href="https://wa.me/919729638599?text=Hello%20Khushi%2C%20I%20found%20your%20portfolio."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Chat on WhatsApp <span aria-hidden="true">↗</span>
+          </a>
+
+          <p class="form-note" id="form-note" aria-live="polite">
+            Your message will be sent to my email.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">K<span>💕</span></span>
+      <span>KHUSHI</span>
+    </a>
+
+    <span class="mono">
+      Made by Khushi · © 2026 Khushi. All rights reserved.
+      <span id="year"></span>
+    </span>
+
+    <a href="#top" class="mono back-top">BACK TO TOP ↑</a>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Main navigation">
+    <a href="index.html" class="nav-link" data-page="home">
+      <span>⌂</span><small>Home</small>
+    </a>
+
+    <a href="about.html" class="nav-link" data-page="about">
+      <span>◉</span><small>About</small>
+    </a>
+
+    <a href="skills.html" class="nav-link" data-page="skills">
+      <span>✳</span><small>Skills</small>
+    </a>
+
+    <a href="projects.html" class="nav-link" data-page="projects">
+      <span>▦</span><small>Projects</small>
+    </a>
+
+    <a href="experience.html" class="nav-link" data-page="experience">
+      <span>↗</span><small>Experience</small>
+    </a>
+
+    <a href="internships.html" class="nav-link" data-page="internships">
+      <span>⌁</span><small>Internships</small>
+    </a>
+
+    <a href="education.html" class="nav-link" data-page="education">
+      <span>⌑</span><small>Education</small>
+    </a>
+
+    <a href="certifications.html" class="nav-link" data-page="certifications">
+      <span>◇</span><small>Certs</small>
+    </a>
+
+    <a href="achievements.html" class="nav-link" data-page="achievements">
+      <span>✦</span><small>Awards</small>
+    </a>
+
+    <a href="gallery.html" class="nav-link" data-page="gallery">
+      <span>▧</span><small>Gallery</small>
+    </a>
+
+    <a href="contact.html" class="nav-link" data-page="contact" aria-current="page">
+      <span>✉</span><small>Contact</small>
+    </a>
+  </nav>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
